@@ -20,7 +20,7 @@ Esta Wiki tem como objetivo **organizar e compartilhar os principais conceitos**
 > Clique nos links abaixo para acessar os resumos por tópico:
 
 - ✅ [Introdução](./introdução)
-- ✅ [Aspectos do Scrum](./Principios)
+- ✅ [Principios](./Principios)
 
 ---
 
