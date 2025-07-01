@@ -44,5 +44,6 @@ Esta Wiki tem como objetivo **organizar e compartilhar os principais conceitos**
 
 ## ✍️ Autor
 
-Kleber – Desenvolvedor Java e entusiasta de metodologias ágeis.
+Kleber Vales  
+Expertise em Java | Spring Framework | DevOps & Cloud | Métodologias Ágeis | Git & GitHub |
 
