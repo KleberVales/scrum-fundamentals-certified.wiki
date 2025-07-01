@@ -45,5 +45,5 @@ Esta Wiki tem como objetivo **organizar e compartilhar os principais conceitos**
 ## ✍️ Autor
 
 Kleber Vales  
-Expertise em Java | Spring Framework | DevOps & Cloud | Métodologias Ágeis | Git & GitHub |
+Desenvolvedor Java | Spring Framework | DevOps & Cloud | Métodologias Ágeis | Git & GitHub |
 
