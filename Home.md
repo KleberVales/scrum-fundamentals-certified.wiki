@@ -30,9 +30,9 @@ Esta Wiki tem como objetivo **organizar e compartilhar os principais conceitos**
 |-----------------------------|-----------|
 | Princípios                  | ✅         |
 | Aspectos                    | ✅         |
-| Papéis                      | ⬜         |
-| Processos                   | ⬜         |
-| Glossário                   | ⬜         |
+| Papéis                      | ✅         |
+| Processos                   | ✅         |
+| Glossário                   | ✅         |
 
 ---
 
