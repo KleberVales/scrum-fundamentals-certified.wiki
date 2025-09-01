@@ -15,5 +15,9 @@
 ### Criar o Sprint Backlog
 
 ## Implementar
+### Criar Entregáveis
+### Realizar Reuniões Diárias (Daily Standup)
+### Manter o Backlog Priorizado do Produto
+
 ## Revisar
 ## Release
