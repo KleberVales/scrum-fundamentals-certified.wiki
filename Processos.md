@@ -9,6 +9,11 @@
 ### Realizar Planejamento de Release
 
 ## Planejar
+### Identificar, Refatorar e Estimar Estórias de Usuário
+### Criar Tarefas
+### Estimar Tarefas
+### Criar o Sprint Backlog
+
 ## Implementar
 ## Revisar
 ## Release
