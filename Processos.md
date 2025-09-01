@@ -20,4 +20,7 @@
 ### Manter o Backlog Priorizado do Produto
 
 ## Revisar
+### Convocar o Sprint Review
+### Convocar a Retrospectiva da Sprint
+
 ## Release
