@@ -24,3 +24,7 @@
 ### Convocar a Retrospectiva da Sprint
 
 ## Release
+### Enviar os Entregáveis
+### Validar os Entregáveis
+### Entregar os Entregáveis
+### Retrospectiva do Projeto
