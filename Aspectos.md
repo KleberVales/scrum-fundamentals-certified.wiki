@@ -22,6 +22,10 @@ O SBOK™ enfatiza que a estrutura deve ser flexível e adaptável, com foco em:
 
 - Empoderamento: Cada membro tem autonomia para tomar decisões dentro de sua área de atuação.
 
+## 🔄 Interações
+
+A organização também envolve como os papéis interagem durante os eventos Scrum (como Sprint Planning, Daily Scrum, Review e Retrospective), garantindo alinhamento e transparência.
+
 # Justificativa de negócios
 # Qualidade
 # Mudança
